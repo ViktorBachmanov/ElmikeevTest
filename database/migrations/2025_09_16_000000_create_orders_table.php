@@ -33,7 +33,6 @@ return new class extends Migration
             $table->string('brand', 32);
             $table->boolean('is_cancel')->default(false);
             $table->date('cancel_dt')->nullable();
-            $table->timestamps();
         });
     }
 
